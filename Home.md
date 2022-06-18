@@ -10,4 +10,4 @@ If I have a bit of fun along the way then that is a bonus.
 
 
 ## Licence
-![Creative Commons](../images/cc-zero.png)
+![Creative Commons](https://github.com/denisjackman/Maturam/blob/main/images/cc-zero.png)
